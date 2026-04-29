@@ -6,12 +6,12 @@ botao.addEventListener('submit', function (event) {
     event.preventDefault();
 
     // ETAPA 1: Pegar os dados
-    const nome1 = prompt("Digite o seu nome:");
+    const nome = prompt("Digite o seu nome:");
     const sobrenome = prompt("Digite o seu sobrenome:");
     const email = prompt("Digite seu email:");
 
     // ETAPA 2: Validações básicas
-    if (!nome1 || !sobrenome || !email) {
+    if (!nome || !sobrenome || !email) {
         alert("Preencha todos os campos do formulário!");
         return; 
     }
@@ -22,11 +22,11 @@ botao.addEventListener('submit', function (event) {
     }
 
     
-    alert(`Cadastro realizado com sucesso! Bem-vindo, ${nome1}!`);
+    alert(`Cadastro realizado com sucesso! Bem-vindo, ${nome}!`);
 
     console.log("==============================");
     console.log("      DADOS DO USUÁRIO        ");
     console.log("==============================");
-    console.log(`👤 Nome Completo: ${nome1} ${sobrenome}`);
+    console.log(`👤 Nome Completo: ${nome} ${sobrenome}`);
     console.log(`📧 E-mail:        ${email}`);
 }); 
